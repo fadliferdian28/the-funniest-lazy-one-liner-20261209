@@ -1,8 +1,8 @@
 # The Funniest Lazy One-Liner
 
-[![make.fun](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7.svg)](https://make.fun/bounties/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
-[![Rank](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/fadliferdian28/the-funniest-lazy-one-liner-20261209/rank.svg)](https://make.fun/bounties/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
-[![Reward](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/fadliferdian28/the-funniest-lazy-one-liner-20261209/reward.svg)](https://make.fun/bounties/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
+[![make.fun](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
+[![Rank](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/fadliferdian28/the-funniest-lazy-one-liner-20261209/rank.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/leaderboard)
+[![Reward](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/fadliferdian28/the-funniest-lazy-one-liner-20261209/reward.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
 
 A make.fun entry for **The Funniest Lazy One-Liner**
 (`u-pad1221-the-funniest-lazy-one-liner-f1153ad7`): one line about being
